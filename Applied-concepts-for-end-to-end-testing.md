@@ -6,7 +6,7 @@ Automatic testing of an application is a widely used concept to verify code qual
 Here, the testing of individual interfaces, functions or units must be distinguished from the testing of the entire function. 
 The basic principle of End-To-End testing is to verify the intended function of a system, not a single component or unit.
 
-In terms of JPLag, we are referring here to testing plagiarism detection and possibly changing detection rate with adjustments in the source code. The tests are intended to detect changes in recognition and thus prevent unwanted adjustments. In order to ensure this in the case of Jplag, the use of as many and different plagiarisms as possible is necessary.
+In terms of JPLag, we are referring here to testing plagiarism detection and possibly changing detection rate with adjustments in the source code. The tests are intended to detect changes in recognition and thus prevent unwanted adjustments. In order to ensure this in the case of JPlag, the use of as many and different plagiarisms as possible is necessary.
 
 # Plagiarisms and their backgrounds
 The concept of plagiarism is widespread and finds its application in all areas of private and public life. 
