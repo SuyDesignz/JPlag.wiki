@@ -1,6 +1,5 @@
 ## End-To-End testing
-The following entry, regarding End-To-End testing for the JPLag plagiarism scanner, contains in-depth information about the background of program code plagiarism, its importance in terms of end-to-end testing and its design. It explains how plagiarisms are created for end-to-edn testing, the theory behind code adaptations, and their detection metrics. 
-The information provided is to be used for scientific purposes only. The examples presented are written in the Java programming language, but can be transferred to other programming languages that have a similar syntactic structure. 
+The following entry, regarding End-To-End testing for the JPLag plagiarism scanner, contains in-depth information about the background of program code plagiarism, its importance in terms of end-to-end testing and its design. It explains how plagiarisms are created for end-to-edn testing, the theory behind code adaptations, and their detection metrics. However, only the rough concept of code plagiarism detection is discussed in a way that the creation of the test data can be understood. The information provided is to be used for scientific purposes only. The examples presented are written in the Java programming language, but can be transferred to other programming languages that have a similar syntactic structure. 
 
 ### Benefits of End-To-End tests
 Automatic testing of an application is a widely used concept to verify code quality and functionality.
@@ -38,10 +37,15 @@ As can be seen from these points, the addition of blank lines, comments or space
 
 After the normalization now a comparison of the deliveries could take place. Here this can be based purely on the remaining text or, as in the case of JPLag, tokens are used instead of the program code which converts certain commands of the program into tokens intended for it. Here the language of the delivered code must be defined.
 
+To convert the equality value of the tokens into a degree of similarity there are several algorithms:
+- Hamming distance ([Error detecting and error correcting codes](https://ieeexplore.ieee.org/abstract/document/6772729))
+- Levenshtein distance ([A Normalized Levenshtein Distance Metric](https://ieeexplore.ieee.org/abstract/document/4160958))
+- Damerau-Levenshtein distance ([A technique for computer detection and correction of spelling errors](https://dl.acm.org/doi/abs/10.1145/363958.363994))
+- Jaro-Winkler distance ([Text Documents Plagiarism Detection using Rabin-Karp and Jaro-Winkler Distance Algorithms](https://www.researchgate.net/profile/Seng-Hansun/publication/316681173_Text_Documents_Plagiarism_Detection_using_Rabin-Karp_and_Jaro-Winkler_Distance_Algorithms/links/59ad1e16458515d09cdfdc4f/Text-Documents-Plagiarism-Detection-using-Rabin-Karp-and-Jaro-Winkler-Distance-Algorithms.pdf))
 
-### was ist code plagiatismus und deren Erkennung
+In summary, there can be various "attacks" on the detection of plagiarism that relate to the detection methods mentioned above. This will be described in more detail in the following chapters and forms the basis of the test data for the End-To-End tests. It should be noted that the more different and more fine-grained adjustments and use of the following changes are found in the test data, the better the effect of the detection of changes in the detection algorithm. 
 
-### Erstellung der testdaten für die endToEnd tests
+### Creation of the test data for the End-To-End tests
 
 
 
