@@ -16,6 +16,34 @@ The concept of plagiarism is widespread and finds its application in all areas o
 > "the process or practice of taking someone else's work or ideas and passing them off as one's own."
 [Def. 1e.  Cambridge Online Dictionary](https://dictionary.cambridge.org/dictionary/english/plagiarism)
 
+### Types of plagiarism
+Plagiarism exists in various forms, but all of them are aimed at passing off someone else's work as one's own. 
+In science, plagiarism often exists in the form of unspecified quotations or changing sentence structure to get around the citation.
+
+This can also be applied to the plagiarism of program code. In this case, program code lines or entire programs are included in the own source code without indicating the source or paying the license for the program. JPlag, on the other hand, specializes in detecting plagiarism in submissions. This means that given programming tasks are tested against each other for plagiarism to prevent that the participants make the source code of others their own.
+
+Unlike the textual content stolen by other scientists, detecting stolen source code is not always trivial. Changing queries, variable names, or program flow can be equated to changing the syntax of a paper. Even if these changes are not supposed to affect the correctness of the program, they are difficult to detect. 
+
+### Detection of code plagiarism
+
+As already described, code plagiarism often results from changes to program code and its flow. Important for the recognition of plagiarism is the agreement of certain parameters/tokens in the recognition workflow. To make this possible the languages must be made syntax-free by the so-called normalization. 
+
+To free the language syntax to be recognized, certain parts of the delivery code must be removed or changed ([Detecting computer code plagiarism in higher education](https://ieeexplore.ieee.org/abstract/document/5196118)):
+- divide code into sections where a section is a function
+- Make variable and function names constant
+- removing blanks or empty lines
+- Remove code comments 
+
+As can be seen from these points, the addition of blank lines, comments or spaces is not decisive for plagiarism detection. It is also important to note that adjustments to normalization can be attributed to the above points. This means for the data of the End-To-End tests that a change can be recognized on the basis of the normalization level, if the plagiarism contains only these certain changes.
+
+After the normalization now a comparison of the deliveries could take place. Here this can be based purely on the remaining text or, as in the case of JPLag, tokens are used instead of the program code which converts certain commands of the program into tokens intended for it. Here the language of the delivered code must be defined.
+
+
+### was ist code plagiatismus und deren Erkennung
+
+### Erstellung der testdaten für die endToEnd tests
+
+
 
 ### Offene Themen
 
